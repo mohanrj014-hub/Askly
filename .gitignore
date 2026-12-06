@@ -7,3 +7,4 @@ __pycache__/
 .streamlit/
 data/chroma_db/
 *.log
+.DS_Store
